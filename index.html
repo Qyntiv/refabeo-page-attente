@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Réfabéo · La pièce qui manquait</title>
+<meta name="description" content="Réfabéo arrive bientôt : la plateforme où une communauté refabrique les pièces de remplacement introuvables.">
+<meta name="theme-color" content="#F6F4ED">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-180.png">
+<meta property="og:title" content="Réfabéo · La pièce qui manquait">
+<meta property="og:description" content="Bientôt : retrouvez ou faites refabriquer la pièce de remplacement introuvable.">
+<meta property="og:image" content="https://refabeo.com/icone-512.png">
+<meta property="og:url" content="https://refabeo.com/">
+<style>
+@font-face { font-family: "Bricolage Grotesque"; font-weight: 200 800; font-display: swap; src: url("fonts/Bricolage.ttf") format("truetype"); }
+@font-face { font-family: "DM Sans"; font-weight: 100 1000; font-display: swap; src: url("fonts/DMSans.ttf") format("truetype"); }
+:root { --bleu: #293BC5; --mandarine: #FF7953; --encre: #17243B; --ivoire: #F6F4ED; --brume: #E5E9F6; --secondaire: #536079; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; }
+body {
+  min-height: 100vh; min-height: 100dvh; display: grid; grid-template-rows: auto 1fr auto;
+  background: var(--ivoire); color: var(--encre);
+  font: 400 18px/1.55 "DM Sans", system-ui, sans-serif;
+}
+header, main, footer { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+header { padding-top: 28px; }
+header img { height: 40px; width: auto; display: block; }
+main { display: grid; align-content: center; gap: 44px; padding-top: 48px; padding-bottom: 48px; }
+h1 {
+  margin: 0 0 18px; font: 700 clamp(2.6rem, 11vw, 5.4rem)/1.02 "Bricolage Grotesque", system-ui, sans-serif;
+  letter-spacing: -0.025em;
+}
+h1 span { background: linear-gradient(transparent 56%, var(--mandarine) 56%, var(--mandarine) 92%, transparent 92%); padding: 0 0.06em; }
+.intro { margin: 0; max-width: 34em; font-size: clamp(1.1rem, 2.6vw, 1.3rem); color: var(--secondaire); }
+.etat { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 22px; font-weight: 650; color: var(--bleu); }
+.etat::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--mandarine); }
+ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; counter-reset: n; border-top: 1px solid #bcc3d6; }
+li { counter-increment: n; display: grid; grid-template-columns: 44px 1fr; gap: 4px 10px; padding: 16px 0; border-bottom: 1px solid #bcc3d6; }
+li::before { content: counter(n); grid-row: span 2; font: 700 2.2rem/1 "Bricolage Grotesque", system-ui, sans-serif; color: var(--bleu); }
+li strong { font: 700 1.15rem/1.2 "Bricolage Grotesque", system-ui, sans-serif; }
+li span { color: var(--secondaire); }
+footer { padding-bottom: 28px; font-size: 0.92rem; color: var(--secondaire); }
+@media (min-width: 760px) {
+  ol { grid-template-columns: repeat(3, 1fr); gap: 0 36px; border-top: 0; }
+  li { border-bottom: 0; border-top: 1px solid #bcc3d6; }
+}
+</style>
+</head>
+<body>
+<header>
+  <img src="refabeo-principal.svg" alt="Réfabéo" width="185" height="40">
+</header>
+<main>
+  <div>
+    <p class="etat">Ouverture prochaine</p>
+    <h1>La pièce qui <span>manquait</span>.</h1>
+    <p class="intro">Un clip de store cassé, une roulette de lave-vaisselle introuvable, un bouton de four qui tourne dans le vide. Réfabéo vous aidera à retrouver la pièce, ou à la faire refabriquer.</p>
+  </div>
+  <ol>
+    <li><strong>Cherchez avec vos mots</strong><span>Pas besoin de connaître le nom technique.</span></li>
+    <li><strong>Vérifiez qu’elle convient</strong><span>Dimensions, référence, détail qui change tout.</span></li>
+    <li><strong>Sinon, demandez-la</strong><span>Une photo suffit. D’autres la cherchent peut-être.</span></li>
+  </ol>
+</main>
+<footer>Réfabéo, un projet porté par Qyntiv.</footer>
+</body>
+</html>
